@@ -65,7 +65,7 @@ export function LandingPage() {
           className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-sm mb-8"
         >
           <Sparkles className="w-4 h-4 text-cyan-400" />
-          <span>Powered by OpenRouter AI</span>
+          <span>Powered by Groq AI</span>
         </motion.div>
 
         <motion.h1

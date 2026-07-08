@@ -8,7 +8,7 @@
 - Supabase auth (email/password + Google) with demo mode fallback
 - 7-step resume builder with auto-save
 - 5 resume templates + color/font customization
-- OpenRouter AI: bio writer, resume enhancer, dream career generator, career analysis
+- Groq AI: bio writer, resume enhancer, dream career generator, career analysis
 - Live preview with zoom
 - PDF export (A4, html2pdf.js)
 - Dark/light mode
@@ -19,7 +19,7 @@
 ```bash
 npm install
 cp .env.example .env
-# Add VITE_SUPABASE_URL, VITE_SUPABASE_ANON_KEY, VITE_OPENROUTER_API_KEY
+# Add VITE_SUPABASE_URL, VITE_SUPABASE_ANON_KEY, VITE_GROQ_API_KEY
 npm run dev
 ```
 
@@ -29,7 +29,7 @@ Open [http://localhost:5173](http://localhost:5173)
 
 Without `.env`, the app runs in **demo mode**:
 - Click **Try Demo Mode** on login/signup
-- AI uses built-in mock responses (configure OpenRouter for live AI)
+- AI uses built-in mock responses (configure Groq for live AI)
 
 ## Environment Variables
 
@@ -37,8 +37,8 @@ Without `.env`, the app runs in **demo mode**:
 |----------|-------------|
 | `VITE_SUPABASE_URL` | Supabase project URL |
 | `VITE_SUPABASE_ANON_KEY` | Supabase anon key |
-| `VITE_OPENROUTER_API_KEY` | OpenRouter API key |
-| `VITE_OPENROUTER_MODEL` | Model id (default: `openai/gpt-4o-mini`) |
+| `VITE_GROQ_API_KEY` | Groq API key |
+| `VITE_GROQ_MODEL` | Model id (default: `llama-3.3-70b-versatile`) |
 
 ## Supabase Setup
 
@@ -70,4 +70,4 @@ src/
 
 ## Tech Stack
 
-React 18 · Vite 6 · Tailwind CSS · Framer Motion · React Router 7 · Supabase · OpenRouter · html2pdf.js · Lucide React
+React 18 · Vite 6 · Tailwind CSS · Framer Motion · React Router 7 · Supabase · Groq · html2pdf.js · Lucide React

@@ -30,7 +30,7 @@ export const DEMO_RESUME_SEED = {
     {
       title: 'NeuralCV Platform',
       description: 'AI resume builder with real-time preview and PDF export serving 2k+ users.',
-      technologies: 'React, Vite, OpenRouter, Supabase',
+      technologies: 'React, Vite, Groq, Supabase',
       github: 'github.com/alexrivera/neuralcv',
       demo: 'https://neuralcv.demo',
       imageUrl: '',
