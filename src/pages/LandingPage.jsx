@@ -43,18 +43,9 @@ export function LandingPage() {
 
   return (
     <div className="relative overflow-hidden">
-      {/* Animated background */}
-      <div className="fixed inset-0 -z-10 dark:bg-slate-950 bg-slate-50">
-        <div className="absolute inset-0 dark:bg-mesh-dark bg-mesh-light" />
-        <motion.div
-          style={{ y: y1 }}
-          className="absolute top-20 left-1/4 w-96 h-96 bg-cyan-500/20 rounded-full blur-[120px]"
-        />
-        <motion.div
-          style={{ y: y2 }}
-          className="absolute top-40 right-1/4 w-80 h-80 bg-purple-500/20 rounded-full blur-[100px]"
-        />
-        <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-cyan-500/50 to-transparent" />
+      {/* Clean background */}
+      <div className="fixed inset-0 -z-10 dark:bg-slate-950 bg-white">
+        <div className="absolute bottom-0 left-0 right-0 h-px bg-slate-200 dark:bg-slate-800" />
       </div>
 
       {/* Hero */}
@@ -104,7 +95,7 @@ export function LandingPage() {
           transition={{ duration: 6, repeat: Infinity }}
           className="mt-20 w-full max-w-4xl mx-auto glass-strong rounded-3xl p-2 shadow-glow"
         >
-          <div className="rounded-2xl bg-gradient-to-br from-slate-900 to-slate-800 p-8 text-left">
+          <div className="rounded-2xl bg-slate-900 border border-slate-800 p-8 text-left">
             <div className="flex gap-2 mb-4">
               <span className="w-3 h-3 rounded-full bg-red-500" />
               <span className="w-3 h-3 rounded-full bg-amber-500" />
@@ -162,7 +153,7 @@ export function LandingPage() {
               <Card>
                 <p className="text-slate-600 dark:text-slate-300 italic">&ldquo;{t.text}&rdquo;</p>
                 <div className="flex items-center gap-3 mt-6">
-                  <div className="w-12 h-12 rounded-full bg-gradient-to-br from-cyan-500 to-purple-600 flex items-center justify-center font-bold text-white">
+                  <div className="w-12 h-12 rounded-full bg-slate-900 dark:bg-slate-100 flex items-center justify-center font-bold text-white dark:text-slate-900">
                     {t.avatar}
                   </div>
                   <div>
